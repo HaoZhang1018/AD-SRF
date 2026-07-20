@@ -119,6 +119,10 @@ CUDA_VISIBLE_DEVICES=0 python testADseg.py config_FMB/config_test_generator_ADse
 - The released code computes 14-class mIoU by default. (Testset lacks bike class.)
 - To obtain 15-class mIoU, a simple normalization adjustment is applied during reporting.
 
+#### 📥 Segmentation Results
+The corresponding semantic segmentation results can be downloaded directly here:
+- [Download segmentation result images (Seg_results.rar)](https://huggingface.co/Frank031105/AD-SRF26/resolve/main/Seg_results.rar?download=true)
+
 ---
 ## 📎 Pretrained Weights
 #### The pretrained weights of our AD-SRF can be found here:
